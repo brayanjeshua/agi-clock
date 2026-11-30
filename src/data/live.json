@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "formula": "agi-readiness-v2",
-  "updatedAt": "2026-11-29T10:00:46.682Z",
+  "updatedAt": "2026-11-30T11:17:52.578Z",
   "agiReadiness": 80.4,
   "agiDistance": 19.6,
   "bottleneckDimension": {
@@ -167,8 +167,8 @@
       "dimension": "codingEngineering",
       "score": 91.9,
       "scoreRaw": 0.919,
-      "modelName": "Qwen3.8 Flash",
-      "modelId": "qwen3.8-flash",
+      "modelName": "Qwen3.8-Flash-Next",
+      "modelId": "qwen3.8-flash-next",
       "totalModels": 69,
       "trend": "flat",
       "source": "llm-stats:livecodebench-v6",
@@ -1652,6 +1652,14 @@
       "agiDistance": 19.6,
       "bottleneckDimension": "agentsAutonomy",
       "updatedAt": "2026-11-29T10:00:46.682Z",
+      "formula": "agi-readiness-v2"
+    },
+    {
+      "date": "Nov 30, 2026",
+      "agiReadiness": 80.4,
+      "agiDistance": 19.6,
+      "bottleneckDimension": "agentsAutonomy",
+      "updatedAt": "2026-11-30T11:17:52.578Z",
       "formula": "agi-readiness-v2"
     }
   ],
