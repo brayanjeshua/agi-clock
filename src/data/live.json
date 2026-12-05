@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "formula": "agi-readiness-v2",
-  "updatedAt": "2026-12-04T02:57:53.571Z",
-  "agiReadiness": 80.4,
-  "agiDistance": 19.6,
+  "updatedAt": "2026-12-05T10:23:21.216Z",
+  "agiReadiness": 80.7,
+  "agiDistance": 19.3,
   "bottleneckDimension": {
     "id": "agentsAutonomy",
     "name": "Agents + Autonomy",
-    "score": 65.9,
-    "distance": 34.1
+    "score": 67.1,
+    "distance": 32.9
   },
   "eta": {
     "status": "trend_unclear",
@@ -39,8 +39,8 @@
       "name": "Agents + Autonomy",
       "weight": 0.3,
       "description": "Computer use, long-horizon professional workflows, planning, and applied office/finance tasks.",
-      "score": 65.9,
-      "distance": 34.1,
+      "score": 67.1,
+      "distance": 32.9,
       "benchmarkCount": 6
     },
     {
@@ -94,7 +94,7 @@
       "scoreRaw": 0.97,
       "modelName": "GPT-6.2 Astra",
       "modelId": "gpt-6.2-astra",
-      "totalModels": 268,
+      "totalModels": 269,
       "trend": "flat",
       "source": "llm-stats:gpqa",
       "description": "PhD-level questions in biology, chemistry, and physics."
@@ -229,7 +229,7 @@
       "scoreRaw": 0.721,
       "modelName": "Qwen4-Max",
       "modelId": "qwen4-max",
-      "totalModels": 16,
+      "totalModels": 17,
       "trend": "flat",
       "source": "llm-stats:apex-agents",
       "description": "Long-horizon professional tasks requiring sustained planning and execution."
@@ -285,12 +285,12 @@
       "name": "Finance Agent v2",
       "category": "Finance Work",
       "dimension": "agentsAutonomy",
-      "score": 59.8,
-      "scoreRaw": 0.5981,
-      "modelName": "Ling 3.0 Flash Fin",
-      "modelId": "ling-3.0-flash-fin",
-      "totalModels": 28,
-      "trend": "flat",
+      "score": 66.7,
+      "scoreRaw": 0.667,
+      "modelName": "MiniMax M4",
+      "modelId": "minimax-m4",
+      "totalModels": 29,
+      "trend": "up",
       "source": "llm-stats:finance-agent-v2",
       "description": "Agentic financial analysis workflows over realistic business tasks."
     },
@@ -1684,6 +1684,14 @@
       "agiDistance": 19.6,
       "bottleneckDimension": "agentsAutonomy",
       "updatedAt": "2026-12-04T02:57:53.571Z",
+      "formula": "agi-readiness-v2"
+    },
+    {
+      "date": "Dec 5, 2026",
+      "agiReadiness": 80.7,
+      "agiDistance": 19.3,
+      "bottleneckDimension": "agentsAutonomy",
+      "updatedAt": "2026-12-05T10:23:21.216Z",
       "formula": "agi-readiness-v2"
     }
   ],
