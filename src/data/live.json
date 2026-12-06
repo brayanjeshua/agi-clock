@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "formula": "agi-readiness-v2",
-  "updatedAt": "2026-12-05T10:23:21.216Z",
+  "updatedAt": "2026-12-06T10:04:23.845Z",
   "agiReadiness": 80.7,
   "agiDistance": 19.3,
   "bottleneckDimension": {
@@ -290,7 +290,7 @@
       "modelName": "MiniMax M4",
       "modelId": "minimax-m4",
       "totalModels": 29,
-      "trend": "up",
+      "trend": "flat",
       "source": "llm-stats:finance-agent-v2",
       "description": "Agentic financial analysis workflows over realistic business tasks."
     },
@@ -1692,6 +1692,14 @@
       "agiDistance": 19.3,
       "bottleneckDimension": "agentsAutonomy",
       "updatedAt": "2026-12-05T10:23:21.216Z",
+      "formula": "agi-readiness-v2"
+    },
+    {
+      "date": "Dec 6, 2026",
+      "agiReadiness": 80.7,
+      "agiDistance": 19.3,
+      "bottleneckDimension": "agentsAutonomy",
+      "updatedAt": "2026-12-06T10:04:23.845Z",
       "formula": "agi-readiness-v2"
     }
   ],
