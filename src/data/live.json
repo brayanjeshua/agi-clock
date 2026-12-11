@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "formula": "agi-readiness-v2",
-  "updatedAt": "2026-12-10T16:35:30.268Z",
+  "updatedAt": "2026-12-11T17:50:50.422Z",
   "agiReadiness": 80.7,
   "agiDistance": 19.3,
   "bottleneckDimension": {
@@ -94,7 +94,7 @@
       "scoreRaw": 0.97,
       "modelName": "GPT-6.2 Astra",
       "modelId": "gpt-6.2-astra",
-      "totalModels": 269,
+      "totalModels": 270,
       "trend": "flat",
       "source": "llm-stats:gpqa",
       "description": "PhD-level questions in biology, chemistry, and physics."
@@ -139,7 +139,7 @@
       "scoreRaw": 0.95,
       "modelName": "Claude Fable 5",
       "modelId": "claude-fable-5",
-      "totalModels": 125,
+      "totalModels": 126,
       "trend": "flat",
       "source": "llm-stats:swe-bench-verified",
       "description": "Real GitHub issue resolution requiring codebase understanding and patching."
@@ -154,7 +154,7 @@
       "scoreRaw": 0.93,
       "modelName": "Claude Fable 5.2",
       "modelId": "claude-fable-5-2",
-      "totalModels": 64,
+      "totalModels": 65,
       "trend": "flat",
       "source": "llm-stats:swe-bench-pro",
       "description": "Complex real-world software engineering tasks with extended multi-step reasoning."
@@ -199,7 +199,7 @@
       "scoreRaw": 0.928,
       "modelName": "SWE-2",
       "modelId": "swe-2",
-      "totalModels": 57,
+      "totalModels": 62,
       "trend": "flat",
       "source": "llm-stats:terminal-bench-2.1",
       "description": "Updated terminal-agent benchmark for autonomous command-line execution."
@@ -274,7 +274,7 @@
       "scoreRaw": 0.729,
       "modelName": "Claude Fable 5.2",
       "modelId": "claude-fable-5-2",
-      "totalModels": 15,
+      "totalModels": 16,
       "trend": "flat",
       "source": "llm-stats:officeqa-pro",
       "description": "Professional knowledge-work tasks involving documents, spreadsheets, and office workflows."
@@ -394,7 +394,7 @@
       "scoreRaw": 0.839,
       "modelName": "Hy4 preview",
       "modelId": "hy4-preview",
-      "totalModels": 14,
+      "totalModels": 15,
       "trend": "flat",
       "source": "llm-stats:widesearch",
       "description": "Broad, parallel search operations across multiple sources."
@@ -1732,6 +1732,14 @@
       "agiDistance": 19.3,
       "bottleneckDimension": "agentsAutonomy",
       "updatedAt": "2026-12-10T16:35:30.268Z",
+      "formula": "agi-readiness-v2"
+    },
+    {
+      "date": "Dec 11, 2026",
+      "agiReadiness": 80.7,
+      "agiDistance": 19.3,
+      "bottleneckDimension": "agentsAutonomy",
+      "updatedAt": "2026-12-11T17:50:50.422Z",
       "formula": "agi-readiness-v2"
     }
   ],
