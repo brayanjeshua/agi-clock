@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "formula": "agi-readiness-v2",
-  "updatedAt": "2026-12-11T17:50:50.422Z",
+  "updatedAt": "2026-12-12T16:41:42.692Z",
   "agiReadiness": 80.7,
   "agiDistance": 19.3,
   "bottleneckDimension": {
@@ -94,7 +94,7 @@
       "scoreRaw": 0.97,
       "modelName": "GPT-6.2 Astra",
       "modelId": "gpt-6.2-astra",
-      "totalModels": 270,
+      "totalModels": 271,
       "trend": "flat",
       "source": "llm-stats:gpqa",
       "description": "PhD-level questions in biology, chemistry, and physics."
@@ -1740,6 +1740,14 @@
       "agiDistance": 19.3,
       "bottleneckDimension": "agentsAutonomy",
       "updatedAt": "2026-12-11T17:50:50.422Z",
+      "formula": "agi-readiness-v2"
+    },
+    {
+      "date": "Dec 12, 2026",
+      "agiReadiness": 80.7,
+      "agiDistance": 19.3,
+      "bottleneckDimension": "agentsAutonomy",
+      "updatedAt": "2026-12-12T16:41:42.692Z",
       "formula": "agi-readiness-v2"
     }
   ],
