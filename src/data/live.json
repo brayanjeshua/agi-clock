@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "formula": "agi-readiness-v2",
-  "updatedAt": "2026-12-13T15:43:59.625Z",
+  "updatedAt": "2026-12-14T17:01:44.816Z",
   "agiReadiness": 80.7,
   "agiDistance": 19.3,
   "bottleneckDimension": {
@@ -1756,6 +1756,14 @@
       "agiDistance": 19.3,
       "bottleneckDimension": "agentsAutonomy",
       "updatedAt": "2026-12-13T15:43:59.625Z",
+      "formula": "agi-readiness-v2"
+    },
+    {
+      "date": "Dec 14, 2026",
+      "agiReadiness": 80.7,
+      "agiDistance": 19.3,
+      "bottleneckDimension": "agentsAutonomy",
+      "updatedAt": "2026-12-14T17:01:44.816Z",
       "formula": "agi-readiness-v2"
     }
   ],
