@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "formula": "agi-readiness-v2",
-  "updatedAt": "2026-12-16T13:18:03.803Z",
+  "updatedAt": "2026-12-17T08:12:23.768Z",
   "agiReadiness": 80.7,
   "agiDistance": 19.3,
   "bottleneckDimension": {
@@ -94,7 +94,7 @@
       "scoreRaw": 0.97,
       "modelName": "GPT-6.2 Astra",
       "modelId": "gpt-6.2-astra",
-      "totalModels": 271,
+      "totalModels": 272,
       "trend": "flat",
       "source": "llm-stats:gpqa",
       "description": "PhD-level questions in biology, chemistry, and physics."
@@ -109,7 +109,7 @@
       "scoreRaw": 0.9033,
       "modelName": "Sakana Namazu",
       "modelId": "sakana-namazu",
-      "totalModels": 143,
+      "totalModels": 144,
       "trend": "flat",
       "source": "llm-stats:mmlu-pro",
       "description": "Harder professional knowledge benchmark across academic and applied domains."
@@ -1780,6 +1780,14 @@
       "agiDistance": 19.3,
       "bottleneckDimension": "agentsAutonomy",
       "updatedAt": "2026-12-16T13:18:03.803Z",
+      "formula": "agi-readiness-v2"
+    },
+    {
+      "date": "Dec 17, 2026",
+      "agiReadiness": 80.7,
+      "agiDistance": 19.3,
+      "bottleneckDimension": "agentsAutonomy",
+      "updatedAt": "2026-12-17T08:12:23.768Z",
       "formula": "agi-readiness-v2"
     }
   ],
