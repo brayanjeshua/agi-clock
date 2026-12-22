@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "formula": "agi-readiness-v2",
-  "updatedAt": "2026-12-21T08:36:27.204Z",
+  "updatedAt": "2026-12-22T08:38:08.217Z",
   "agiReadiness": 80.7,
   "agiDistance": 19.3,
   "bottleneckDimension": {
@@ -94,7 +94,7 @@
       "scoreRaw": 0.97,
       "modelName": "GPT-6.2 Astra",
       "modelId": "gpt-6.2-astra",
-      "totalModels": 272,
+      "totalModels": 275,
       "trend": "flat",
       "source": "llm-stats:gpqa",
       "description": "PhD-level questions in biology, chemistry, and physics."
@@ -139,7 +139,7 @@
       "scoreRaw": 0.95,
       "modelName": "Claude Fable 5",
       "modelId": "claude-fable-5",
-      "totalModels": 126,
+      "totalModels": 127,
       "trend": "flat",
       "source": "llm-stats:swe-bench-verified",
       "description": "Real GitHub issue resolution requiring codebase understanding and patching."
@@ -154,7 +154,7 @@
       "scoreRaw": 0.93,
       "modelName": "Claude Fable 5.2",
       "modelId": "claude-fable-5-2",
-      "totalModels": 65,
+      "totalModels": 66,
       "trend": "flat",
       "source": "llm-stats:swe-bench-pro",
       "description": "Complex real-world software engineering tasks with extended multi-step reasoning."
@@ -169,7 +169,7 @@
       "scoreRaw": 0.919,
       "modelName": "Qwen3.8 Flash",
       "modelId": "qwen3.8-flash",
-      "totalModels": 69,
+      "totalModels": 70,
       "trend": "flat",
       "source": "llm-stats:livecodebench-v6",
       "description": "Contamination-resistant competitive programming tasks collected over time."
@@ -199,7 +199,7 @@
       "scoreRaw": 0.928,
       "modelName": "SWE-2",
       "modelId": "swe-2",
-      "totalModels": 62,
+      "totalModels": 64,
       "trend": "flat",
       "source": "llm-stats:terminal-bench-2.1",
       "description": "Updated terminal-agent benchmark for autonomous command-line execution."
@@ -229,7 +229,7 @@
       "scoreRaw": 0.721,
       "modelName": "Qwen4-Max",
       "modelId": "qwen4-max",
-      "totalModels": 17,
+      "totalModels": 18,
       "trend": "flat",
       "source": "llm-stats:apex-agents",
       "description": "Long-horizon professional tasks requiring sustained planning and execution."
@@ -379,7 +379,7 @@
       "scoreRaw": 0.921,
       "modelName": "Kimi K3.1 Pro",
       "modelId": "kimi-k3.1-pro",
-      "totalModels": 77,
+      "totalModels": 78,
       "trend": "flat",
       "source": "llm-stats:browsecomp",
       "description": "Persistent web browsing and hard-to-find information retrieval."
@@ -409,7 +409,7 @@
       "scoreRaw": 0.95,
       "modelName": "Kimi K3",
       "modelId": "kimi-k3",
-      "totalModels": 13,
+      "totalModels": 14,
       "trend": "flat",
       "source": "llm-stats:deepsearchqa",
       "description": "Multi-hop deep search and answer retrieval."
@@ -1820,6 +1820,14 @@
       "agiDistance": 19.3,
       "bottleneckDimension": "agentsAutonomy",
       "updatedAt": "2026-12-21T08:36:27.204Z",
+      "formula": "agi-readiness-v2"
+    },
+    {
+      "date": "Dec 22, 2026",
+      "agiReadiness": 80.7,
+      "agiDistance": 19.3,
+      "bottleneckDimension": "agentsAutonomy",
+      "updatedAt": "2026-12-22T08:38:08.217Z",
       "formula": "agi-readiness-v2"
     }
   ],
