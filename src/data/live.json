@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "formula": "agi-readiness-v2",
-  "updatedAt": "2026-12-23T08:31:29.543Z",
+  "updatedAt": "2026-12-24T08:30:19.183Z",
   "agiReadiness": 80.7,
   "agiDistance": 19.3,
   "bottleneckDimension": {
@@ -64,7 +64,7 @@
       "scoreRaw": 0.95,
       "modelName": "GPT-6 Astra",
       "modelId": "gpt-6-astra",
-      "totalModels": 20,
+      "totalModels": 21,
       "trend": "flat",
       "source": "llm-stats:arc-agi-v2",
       "description": "Abstract grid transformation tasks for fluid reasoning and novel problem solving."
@@ -94,7 +94,7 @@
       "scoreRaw": 0.97,
       "modelName": "GPT-6.2 Astra",
       "modelId": "gpt-6.2-astra",
-      "totalModels": 275,
+      "totalModels": 277,
       "trend": "flat",
       "source": "llm-stats:gpqa",
       "description": "PhD-level questions in biology, chemistry, and physics."
@@ -124,7 +124,7 @@
       "scoreRaw": 0.89,
       "modelName": "GPT-5.6 Sol",
       "modelId": "gpt-5.6-sol",
-      "totalModels": 17,
+      "totalModels": 19,
       "trend": "flat",
       "source": "llm-stats:frontiermath",
       "description": "Advanced unpublished mathematical problems authored and reviewed by expert mathematicians."
@@ -167,8 +167,8 @@
       "dimension": "codingEngineering",
       "score": 91.9,
       "scoreRaw": 0.919,
-      "modelName": "Qwen3.8 Flash",
-      "modelId": "qwen3.8-flash",
+      "modelName": "Qwen3.8-Flash-Next",
+      "modelId": "qwen3.8-flash-next",
       "totalModels": 70,
       "trend": "flat",
       "source": "llm-stats:livecodebench-v6",
@@ -289,7 +289,7 @@
       "scoreRaw": 0.667,
       "modelName": "MiniMax M4",
       "modelId": "minimax-m4",
-      "totalModels": 29,
+      "totalModels": 30,
       "trend": "flat",
       "source": "llm-stats:finance-agent-v2",
       "description": "Agentic financial analysis workflows over realistic business tasks."
@@ -1836,6 +1836,14 @@
       "agiDistance": 19.3,
       "bottleneckDimension": "agentsAutonomy",
       "updatedAt": "2026-12-23T08:31:29.543Z",
+      "formula": "agi-readiness-v2"
+    },
+    {
+      "date": "Dec 24, 2026",
+      "agiReadiness": 80.7,
+      "agiDistance": 19.3,
+      "bottleneckDimension": "agentsAutonomy",
+      "updatedAt": "2026-12-24T08:30:19.183Z",
       "formula": "agi-readiness-v2"
     }
   ],
