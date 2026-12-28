@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "formula": "agi-readiness-v2",
-  "updatedAt": "2026-12-27T08:28:57.166Z",
-  "agiReadiness": 80.7,
-  "agiDistance": 19.3,
+  "updatedAt": "2026-12-28T09:31:15.233Z",
+  "agiReadiness": 81,
+  "agiDistance": 19,
   "bottleneckDimension": {
     "id": "agentsAutonomy",
     "name": "Agents + Autonomy",
-    "score": 67.1,
-    "distance": 32.9
+    "score": 67.8,
+    "distance": 32.2
   },
   "eta": {
     "status": "trend_unclear",
@@ -39,8 +39,8 @@
       "name": "Agents + Autonomy",
       "weight": 0.3,
       "description": "Computer use, long-horizon professional workflows, planning, and applied office/finance tasks.",
-      "score": 67.1,
-      "distance": 32.9,
+      "score": 67.8,
+      "distance": 32.2,
       "benchmarkCount": 6
     },
     {
@@ -48,8 +48,8 @@
       "name": "Tool Use + Search Reliability",
       "weight": 0.15,
       "description": "Tool calling, web/search persistence, user-policy following, and repeated agent reliability proxies.",
-      "score": 85.4,
-      "distance": 14.6,
+      "score": 85.5,
+      "distance": 14.5,
       "benchmarkCount": 8
     }
   ],
@@ -79,7 +79,7 @@
       "scoreRaw": 0.732,
       "modelName": "Claude Fable 5.2",
       "modelId": "claude-fable-5-2",
-      "totalModels": 119,
+      "totalModels": 120,
       "trend": "flat",
       "source": "llm-stats:humanity's-last-exam",
       "description": "2,500 expert-vetted multimodal questions across math, science, humanities, and vision."
@@ -94,7 +94,7 @@
       "scoreRaw": 0.97,
       "modelName": "GPT-6.2 Astra",
       "modelId": "gpt-6.2-astra",
-      "totalModels": 277,
+      "totalModels": 279,
       "trend": "flat",
       "source": "llm-stats:gpqa",
       "description": "PhD-level questions in biology, chemistry, and physics."
@@ -139,7 +139,7 @@
       "scoreRaw": 0.95,
       "modelName": "Claude Fable 5",
       "modelId": "claude-fable-5",
-      "totalModels": 127,
+      "totalModels": 128,
       "trend": "flat",
       "source": "llm-stats:swe-bench-verified",
       "description": "Real GitHub issue resolution requiring codebase understanding and patching."
@@ -167,9 +167,9 @@
       "dimension": "codingEngineering",
       "score": 91.9,
       "scoreRaw": 0.919,
-      "modelName": "Qwen3.8-Flash-Next",
-      "modelId": "qwen3.8-flash-next",
-      "totalModels": 70,
+      "modelName": "Qwen3.8 Flash",
+      "modelId": "qwen3.8-flash",
+      "totalModels": 71,
       "trend": "flat",
       "source": "llm-stats:livecodebench-v6",
       "description": "Contamination-resistant competitive programming tasks collected over time."
@@ -199,7 +199,7 @@
       "scoreRaw": 0.928,
       "modelName": "SWE-2",
       "modelId": "swe-2",
-      "totalModels": 64,
+      "totalModels": 65,
       "trend": "flat",
       "source": "llm-stats:terminal-bench-2.1",
       "description": "Updated terminal-agent benchmark for autonomous command-line execution."
@@ -225,12 +225,12 @@
       "name": "APEX-Agents",
       "category": "Long-Horizon Agents",
       "dimension": "agentsAutonomy",
-      "score": 72.1,
-      "scoreRaw": 0.721,
-      "modelName": "Qwen4-Max",
-      "modelId": "qwen4-max",
-      "totalModels": 18,
-      "trend": "flat",
+      "score": 76.2,
+      "scoreRaw": 0.762,
+      "modelName": "Kimi K3.2 Flash",
+      "modelId": "kimi-k3.2-flash",
+      "totalModels": 20,
+      "trend": "up",
       "source": "llm-stats:apex-agents",
       "description": "Long-horizon professional tasks requiring sustained planning and execution."
     },
@@ -274,7 +274,7 @@
       "scoreRaw": 0.729,
       "modelName": "Claude Fable 5.2",
       "modelId": "claude-fable-5-2",
-      "totalModels": 16,
+      "totalModels": 17,
       "trend": "flat",
       "source": "llm-stats:officeqa-pro",
       "description": "Professional knowledge-work tasks involving documents, spreadsheets, and office workflows."
@@ -364,7 +364,7 @@
       "scoreRaw": 0.784,
       "modelName": "GLM-5.3-Flash",
       "modelId": "glm-5.3-flash",
-      "totalModels": 42,
+      "totalModels": 43,
       "trend": "flat",
       "source": "llm-stats:toolathlon",
       "description": "Multi-tool proficiency across diverse tool-use categories."
@@ -375,12 +375,12 @@
       "name": "BrowseComp",
       "category": "Search",
       "dimension": "toolSearchReliability",
-      "score": 92.1,
-      "scoreRaw": 0.921,
-      "modelName": "Kimi K3.1 Pro",
-      "modelId": "kimi-k3.1-pro",
-      "totalModels": 78,
-      "trend": "flat",
+      "score": 93,
+      "scoreRaw": 0.93,
+      "modelName": "Ling 3.3 Flash",
+      "modelId": "ling-3.3-flash",
+      "totalModels": 79,
+      "trend": "up",
       "source": "llm-stats:browsecomp",
       "description": "Persistent web browsing and hard-to-find information retrieval."
     },
@@ -1868,6 +1868,14 @@
       "agiDistance": 19.3,
       "bottleneckDimension": "agentsAutonomy",
       "updatedAt": "2026-12-27T08:28:57.166Z",
+      "formula": "agi-readiness-v2"
+    },
+    {
+      "date": "Dec 28, 2026",
+      "agiReadiness": 81,
+      "agiDistance": 19,
+      "bottleneckDimension": "agentsAutonomy",
+      "updatedAt": "2026-12-28T09:31:15.233Z",
       "formula": "agi-readiness-v2"
     }
   ],
