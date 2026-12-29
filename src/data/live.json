@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "formula": "agi-readiness-v2",
-  "updatedAt": "2026-12-28T09:31:15.233Z",
+  "updatedAt": "2026-12-29T09:15:58.858Z",
   "agiReadiness": 81,
   "agiDistance": 19,
   "bottleneckDimension": {
@@ -230,7 +230,7 @@
       "modelName": "Kimi K3.2 Flash",
       "modelId": "kimi-k3.2-flash",
       "totalModels": 20,
-      "trend": "up",
+      "trend": "flat",
       "source": "llm-stats:apex-agents",
       "description": "Long-horizon professional tasks requiring sustained planning and execution."
     },
@@ -380,7 +380,7 @@
       "modelName": "Ling 3.3 Flash",
       "modelId": "ling-3.3-flash",
       "totalModels": 79,
-      "trend": "up",
+      "trend": "flat",
       "source": "llm-stats:browsecomp",
       "description": "Persistent web browsing and hard-to-find information retrieval."
     },
@@ -1876,6 +1876,14 @@
       "agiDistance": 19,
       "bottleneckDimension": "agentsAutonomy",
       "updatedAt": "2026-12-28T09:31:15.233Z",
+      "formula": "agi-readiness-v2"
+    },
+    {
+      "date": "Dec 29, 2026",
+      "agiReadiness": 81,
+      "agiDistance": 19,
+      "bottleneckDimension": "agentsAutonomy",
+      "updatedAt": "2026-12-29T09:15:58.858Z",
       "formula": "agi-readiness-v2"
     }
   ],
