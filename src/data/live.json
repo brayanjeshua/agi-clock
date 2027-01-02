@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "formula": "agi-readiness-v2",
-  "updatedAt": "2027-01-01T09:29:29.188Z",
-  "agiReadiness": 81,
-  "agiDistance": 19,
+  "updatedAt": "2027-01-02T08:54:06.806Z",
+  "agiReadiness": 81.7,
+  "agiDistance": 18.3,
   "bottleneckDimension": {
     "id": "agentsAutonomy",
     "name": "Agents + Autonomy",
-    "score": 67.8,
-    "distance": 32.2
+    "score": 70.1,
+    "distance": 29.9
   },
   "eta": {
     "status": "trend_unclear",
@@ -39,8 +39,8 @@
       "name": "Agents + Autonomy",
       "weight": 0.3,
       "description": "Computer use, long-horizon professional workflows, planning, and applied office/finance tasks.",
-      "score": 67.8,
-      "distance": 32.2,
+      "score": 70.1,
+      "distance": 29.9,
       "benchmarkCount": 6
     },
     {
@@ -167,8 +167,8 @@
       "dimension": "codingEngineering",
       "score": 91.9,
       "scoreRaw": 0.919,
-      "modelName": "Qwen3.8 Flash",
-      "modelId": "qwen3.8-flash",
+      "modelName": "Qwen3.8-Flash-Next",
+      "modelId": "qwen3.8-flash-next",
       "totalModels": 71,
       "trend": "flat",
       "source": "llm-stats:livecodebench-v6",
@@ -225,12 +225,12 @@
       "name": "APEX-Agents",
       "category": "Long-Horizon Agents",
       "dimension": "agentsAutonomy",
-      "score": 76.2,
-      "scoreRaw": 0.762,
-      "modelName": "Kimi K3.2 Flash",
-      "modelId": "kimi-k3.2-flash",
-      "totalModels": 20,
-      "trend": "flat",
+      "score": 84,
+      "scoreRaw": 0.84,
+      "modelName": "Grok 5 Beta",
+      "modelId": "grok-5-beta",
+      "totalModels": 21,
+      "trend": "up",
       "source": "llm-stats:apex-agents",
       "description": "Long-horizon professional tasks requiring sustained planning and execution."
     },
@@ -270,12 +270,12 @@
       "name": "OfficeQA Pro",
       "category": "Office Work",
       "dimension": "agentsAutonomy",
-      "score": 72.9,
-      "scoreRaw": 0.729,
-      "modelName": "Claude Fable 5.2",
-      "modelId": "claude-fable-5-2",
-      "totalModels": 17,
-      "trend": "flat",
+      "score": 78.9,
+      "scoreRaw": 0.789,
+      "modelName": "Grok 5 Beta",
+      "modelId": "grok-5-beta",
+      "totalModels": 18,
+      "trend": "up",
       "source": "llm-stats:officeqa-pro",
       "description": "Professional knowledge-work tasks involving documents, spreadsheets, and office workflows."
     },
@@ -1908,6 +1908,14 @@
       "agiDistance": 19,
       "bottleneckDimension": "agentsAutonomy",
       "updatedAt": "2027-01-01T09:29:29.188Z",
+      "formula": "agi-readiness-v2"
+    },
+    {
+      "date": "Jan 2, 2027",
+      "agiReadiness": 81.7,
+      "agiDistance": 18.3,
+      "bottleneckDimension": "agentsAutonomy",
+      "updatedAt": "2027-01-02T08:54:06.806Z",
       "formula": "agi-readiness-v2"
     }
   ],
